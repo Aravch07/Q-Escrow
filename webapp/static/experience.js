@@ -127,7 +127,7 @@ function mountProductLanding(){
  ];
  login.insertAdjacentHTML('beforebegin',`<main id="main" class="product-landing motion-site" tabindex="-1">
  <header class="product-nav"><a class="logo" href="/" aria-label="PQ-Escrow home">${brand()}</a><div>
- <button class="product-nav-link" data-product-story>How it works</button><a href="/?demo=1#overview">Explore workspace</a>
+ <button class="product-nav-link" data-product-story>How it works</button><a href="/?demo=1#scopeguard">Explore workspace</a>
  <button class="secondary" data-product-access>Sign in</button><a class="button" href="/?signup=1">Get started ${icon('arrow')}</a></div></header>
  <section class="motion-hero">
  <div class="motion-hero-copy" data-enter><p class="eyebrow">PQ-Escrow / Work marketplace</p>
